@@ -39,3 +39,33 @@ clock regression, config validation and ring-buffer wrap.
 This block serves one goal: safe systems software for industries and
 safety-critical environments, where the monitor must fail loudly and
 safely instead of quietly and wrongly.
+
+## Day 50: Telemetry Ring Buffer With Gap Detection (Rust)
+
+[`day-50-telemetry-ring/`](day-50-telemetry-ring/) - a plant gateway
+buffering sensor frames has two silent killers: unbounded buffering until
+memory dies, and dropped frames nobody notices, so the chart draws a smooth
+line over the gap where the machine tripped. This fixed-capacity ring
+(no heap in the core, `#![forbid(unsafe_code)]`) overwrites the oldest
+frame and *counts* every overwrite; sequence numbers make gaps and
+duplicate/late frames typed, counted events; statistics are exact
+fixed-point milli-units with i128 accumulation; and a `degraded()` verdict
+tells the operator the forwarded data must be marked as such.
+
+6 unit tests pass; `cargo clippy --all-targets -- -D warnings` clean.
+
+![Day 50 actual test output](docs/screenshots/day-50-output.svg)
+
+```bash
+cd day-50-telemetry-ring
+rustc --edition 2021 -O src/main.rs -o ring && ./ring
+rustc --edition 2021 --test src/main.rs -o ring_test && ./ring_test
+```
+
+## Contributors
+
+- **Mashhood Ali** ([@MASHHOOD2019](https://github.com/MASHHOOD2019)) - author and maintainer.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

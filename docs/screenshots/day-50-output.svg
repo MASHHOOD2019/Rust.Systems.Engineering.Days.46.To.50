@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="329" viewBox="0 0 980 329"><rect width="980" height="329" rx="10" fill="#0b1020"/><circle cx="22" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="66" cy="20" r="6" fill="#28c840"/><text x="88" y="25" fill="#8b9bb4" font-family="monospace" font-size="13">Day 50 actual test output - Rust.Systems.Engineering.Days.46.To.50</text><text x="18" y="58" fill="#d6deeb" font-family="monospace" font-size="13">push seq=1 -&gt; Stored</text>
+<text x="18" y="77" fill="#d6deeb" font-family="monospace" font-size="13">push seq=2 -&gt; Stored</text>
+<text x="18" y="96" fill="#d6deeb" font-family="monospace" font-size="13">push seq=3 -&gt; Stored</text>
+<text x="18" y="115" fill="#d6deeb" font-family="monospace" font-size="13">push seq=7 -&gt; StoredWithGap { missing: 3 }</text>
+<text x="18" y="134" fill="#d6deeb" font-family="monospace" font-size="13">push seq=8 -&gt; Stored</text>
+<text x="18" y="153" fill="#d6deeb" font-family="monospace" font-size="13">buffered=4 missing=3 overwritten=1 degraded=true</text>
+<text x="18" y="172" fill="#d6deeb" font-family="monospace" font-size="13">stats (min,max,mean) milli = Some((2000, 8000, 5000))</text>
+<text x="18" y="191" fill="#d6deeb" font-family="monospace" font-size="13">running 6 tests</text>
+<text x="18" y="210" fill="#d6deeb" font-family="monospace" font-size="13">test tests::duplicate_and_late_frames_rejected ... ok</text>
+<text x="18" y="229" fill="#d6deeb" font-family="monospace" font-size="13">test tests::empty_ring_has_no_stats_and_is_not_degraded ... ok</text>
+<text x="18" y="248" fill="#d6deeb" font-family="monospace" font-size="13">test tests::stats_exact_in_milli_units ... ok</text>
+<text x="18" y="267" fill="#d6deeb" font-family="monospace" font-size="13">test tests::gap_is_counted_not_hidden ... ok</text>
+<text x="18" y="286" fill="#d6deeb" font-family="monospace" font-size="13">test tests::wrap_overwrites_oldest_and_counts_it ... ok</text>
+<text x="18" y="305" fill="#d6deeb" font-family="monospace" font-size="13">test tests::zero_capacity_is_typed_fault ... ok</text>
+<text x="18" y="324" fill="#d6deeb" font-family="monospace" font-size="13">test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s</text></svg>
